@@ -2,20 +2,23 @@ class Solution {
 public:
     string convert(string s, int n) {
         string ans = "";
-         if (1>=n) return s;
-        vector<string> res(n);
-        int step = 1;
+        if (1 >= n)
+            return s;
+        vector<string> v(n);
         int row = 0;
-        for (auto ch : s) {
-            res[row].push_back(ch);
+        int d = 1;
+        for (auto x : s) {
+            v[row].push_back(x);
             if (row == 0)
-                step = 1;
+                d = 1;
             else if (row == n - 1)
-                step = -1;
-            row += step;
+                d = -1;
+            row += d;
         }
-        for (auto ch : res)
-            ans += ch;
+        for (auto x : v)
+            ans += x;
         return ans;
     }
 };
+
+//
