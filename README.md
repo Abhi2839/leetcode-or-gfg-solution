@@ -75,6 +75,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [0039-combination-sum](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0048-rotate-image) |
@@ -583,6 +584,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [0015-3sum](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0125-valid-palindrome) |
@@ -747,6 +749,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [0005-longest-palindromic-substring](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0063-unique-paths-ii) |
 | [0118-pascals-triangle](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0131-palindrome-partitioning) |
@@ -945,6 +948,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0145-binary-tree-postorder-traversal) |
@@ -1004,6 +1008,7 @@ Consider starring ⭐ the repository to support and track future updates.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/2104-sum-of-subarray-ranges) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
