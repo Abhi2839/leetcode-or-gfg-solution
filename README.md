@@ -242,6 +242,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [0258-add-digits](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0507-perfect-number) |
@@ -1062,6 +1063,7 @@ Consider starring ⭐ the repository to support and track future updates.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
