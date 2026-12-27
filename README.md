@@ -285,6 +285,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -473,6 +474,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [3838-weighted-word-mapping](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3838-weighted-word-mapping) |
 | [3839-number-of-prefix-connected-groups](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3839-number-of-prefix-connected-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -847,6 +849,7 @@ Consider starring ⭐ the repository to support and track future updates.
 | [3838-weighted-word-mapping](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/3894-traffic-signal-color) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/Abhi2839/leetcode-or-gfg-solution/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Bit Manipulation
 |  |
